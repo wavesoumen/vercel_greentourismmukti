@@ -1,0 +1,138 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Mukti Green Tourism - Earthy Natural Design System */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lato:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    /* Earthy Natural Color Palette */
+    --background: 40 33% 98%;
+    --foreground: 25 20% 15%;
+
+    --card: 40 30% 97%;
+    --card-foreground: 25 20% 15%;
+
+    --popover: 40 30% 97%;
+    --popover-foreground: 25 20% 15%;
+
+    /* Forest Green - Primary */
+    --primary: 142 45% 28%;
+    --primary-foreground: 40 33% 98%;
+
+    /* Warm Beige - Secondary */
+    --secondary: 35 30% 90%;
+    --secondary-foreground: 25 20% 15%;
+
+    /* Muted Earth Tones */
+    --muted: 35 20% 92%;
+    --muted-foreground: 25 10% 45%;
+
+    /* Earth Brown - Accent */
+    --accent: 28 40% 35%;
+    --accent-foreground: 40 33% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 142 45% 28%;
+
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --earth-brown: 28 40% 35%;
+    --forest-green: 142 45% 28%;
+    --forest-green-light: 142 35% 45%;
+    --warm-beige: 35 30% 90%;
+    --cream: 40 33% 98%;
+    --sand: 38 25% 80%;
+    --deep-green: 142 50% 20%;
+
+    --sidebar-background: 40 30% 97%;
+    --sidebar-foreground: 25 20% 15%;
+    --sidebar-primary: 142 45% 28%;
+    --sidebar-primary-foreground: 40 33% 98%;
+    --sidebar-accent: 35 30% 90%;
+    --sidebar-accent-foreground: 25 20% 15%;
+    --sidebar-border: 35 20% 85%;
+    --sidebar-ring: 142 45% 28%;
+
+    /* Typography */
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Lato', sans-serif;
+  }
+
+  .dark {
+    --background: 25 20% 10%;
+    --foreground: 40 33% 95%;
+
+    --card: 25 20% 12%;
+    --card-foreground: 40 33% 95%;
+
+    --popover: 25 20% 12%;
+    --popover-foreground: 40 33% 95%;
+
+    --primary: 142 40% 45%;
+    --primary-foreground: 25 20% 10%;
+
+    --secondary: 28 25% 20%;
+    --secondary-foreground: 40 33% 95%;
+
+    --muted: 28 20% 18%;
+    --muted-foreground: 35 15% 60%;
+
+    --accent: 35 35% 50%;
+    --accent-foreground: 25 20% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 28 20% 20%;
+    --input: 28 20% 20%;
+    --ring: 142 40% 45%;
+
+    --sidebar-background: 25 20% 12%;
+    --sidebar-foreground: 40 33% 95%;
+    --sidebar-primary: 142 40% 45%;
+    --sidebar-primary-foreground: 25 20% 10%;
+    --sidebar-accent: 28 25% 20%;
+    --sidebar-accent-foreground: 40 33% 95%;
+    --sidebar-border: 28 20% 20%;
+    --sidebar-ring: 142 40% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent;
+  }
+
+  .bg-nature-pattern {
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 0C30 16.569 16.569 30 0 30c16.569 0 30 13.431 30 30 0-16.569 13.431-30 30-30-16.569 0-30-13.431-30-30z' fill='%23228B22' fill-opacity='0.03'/%3E%3C/svg%3E");
+  }
+}
